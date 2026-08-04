@@ -1,0 +1,16 @@
+{
+  "color": [
+    {
+      "name": "brand_primary",
+      "value": "#B8CEDE"
+    },
+    {
+      "name": "brand_accent",
+      "value": "#7D8D9C"
+    },
+    {
+      "name": "brand_bg",
+      "value": "#0D0F12"
+    }
+  ]
+}

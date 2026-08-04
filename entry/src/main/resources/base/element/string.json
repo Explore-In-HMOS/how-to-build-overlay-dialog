@@ -1,0 +1,24 @@
+{
+  "string": [
+    {
+      "name": "module_desc",
+      "value": "module description"
+    },
+    {
+      "name": "EntryAbility_desc",
+      "value": "description"
+    },
+    {
+      "name": "EntryAbility_label",
+      "value": "label"
+    },
+    {
+      "name": "brand_name",
+      "value": "Brand A"
+    },
+    {
+      "name": "brand_slogan",
+      "value": "Default theme"
+    }
+  ]
+}

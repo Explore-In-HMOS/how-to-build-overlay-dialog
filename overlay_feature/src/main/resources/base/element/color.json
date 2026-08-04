@@ -1,0 +1,20 @@
+{
+  "color": [
+    {
+      "name": "brand_primary",
+      "value": "#A8C0D6"
+    },
+    {
+      "name": "brand_accent",
+      "value": "#6B7B8C"
+    },
+    {
+      "name": "brand_bg",
+      "value": "#1A1D21"
+    },
+    {
+      "name": "overlay_demo_color",
+      "value": "#EF4444"
+    }
+  ]
+}

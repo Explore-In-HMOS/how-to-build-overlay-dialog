@@ -1,0 +1,16 @@
+{
+  "string": [
+    {
+      "name": "shared_desc",
+      "value": "description"
+    },
+    {
+      "name": "brand_name",
+      "value": "Brand B"
+    },
+    {
+      "name": "brand_slogan",
+      "value": "Overlay theme"
+    }
+  ]
+}

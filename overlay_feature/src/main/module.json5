@@ -1,0 +1,14 @@
+{
+  "module": {
+    "name": "overlay_feature",
+    "type": "shared",
+    "targetModuleName": "entry",
+    "targetPriority": 1,
+    "description": "$string:shared_desc",
+    "deviceTypes": [
+      "wearable"
+    ],
+    "deliveryWithInstall": true,
+    "pages": "$profile:main_pages"
+  }
+}
